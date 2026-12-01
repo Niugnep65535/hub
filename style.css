@@ -82,6 +82,7 @@ img {
     font-size: 2rem;
     margin-right: 0.5rem;
     color: var(--secondary);
+    font-style: normal;
 }
 
 /* Social Links */
