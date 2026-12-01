@@ -61,6 +61,7 @@ main {
     margin: 0 auto;
     background-color: var(--mantle);
     padding: 1rem;
+    padding-top: 1rem;
     border-radius: 40px;
 }
 
@@ -89,13 +90,12 @@ img {
 
 .social-links {
     display: grid;
-    grid-template-columns: repeat(2, 40%);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     justify-content: center;
-    gap: 0.5rem;
+    gap: 1.5rem;
     margin: 1rem auto 0;
     padding: 0;
     list-style: none;
-    max-width: 800px;
 }
 
 .social-links li {
@@ -142,7 +142,7 @@ img {
 
 /* Projects */
 
-.projects {
+section {
     margin: 5rem auto;
     padding: 0 1rem;
 }
