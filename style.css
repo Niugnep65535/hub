@@ -80,6 +80,7 @@ img {
     text-align: center;
     font-family: "JetBrainsMono Nerd Font", monospace;
     font-size: 2rem;
+    margin-right: 0.5rem;
     color: var(--secondary);
 }
 
@@ -106,6 +107,10 @@ img {
     align-items: center;
     justify-content: center;
     gap: 1rem;
+
+    /* 能改成由上到下排列嗎 */
+    align-items: center;
+    flex-direction: column;
 
     width: 100%;
     padding: 1rem;
