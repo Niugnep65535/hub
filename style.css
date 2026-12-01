@@ -1,5 +1,5 @@
 
-@import url("https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/jetbrains-nerd-font.css");
+@import url("https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/firacode-nerd-font.css");
 @import url("https://fonts.googleapis.com/css2?family=Huninn&display=swap");
 
 /* Catppuccin Mocha */
@@ -78,7 +78,7 @@ img {
 
 .logo {
     text-align: center;
-    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-family: " Nerd Font", monospace;
     font-size: 2rem;
     margin-right: 0.5rem;
     color: var(--secondary);
@@ -229,7 +229,7 @@ img {
 
 .license::before {
     content: " ";
-    font-family: "JetBrainsMono Nerd Font";
+    font-family: "FiraCode Nerd Font";
     margin-right: 0.4rem;
 }
 
