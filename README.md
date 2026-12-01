@@ -1,14 +1,5 @@
-# "The Hub"
-眾所周知，後室有個叫做 The Hub 的特殊樓層，能把人帶到任何樓層。
+# Vue 3 + Vite
 
-本專案類似 Linktree，用於放置 Niugnep 的連結、專案等。
+This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
-## Before Emailing
-I hate the marketing plans. They aren't needed for a personal blog.
-
-DO NOT send those to me!
-
-## 授權
-[MIT License](LICENSE)。
-
-<!-- refresh pages -->
+Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
